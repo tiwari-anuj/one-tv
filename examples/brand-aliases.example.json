@@ -1,0 +1,6 @@
+{
+  "_comment": "OPTIONAL, for private testing only. Maps real-world brand names people say out loud onto ONE TV's fictional catalog ids. These are third-party trademarks: the default build does NOT load this file, and the hackathon demo video must not show them (Official Rules: no third-party trademarks without permission). Replace the targets with your own licensed integrations if you ship this for real.",
+  "apps": { "netflix": "lumeo", "prime video": "lumeo", "youtube": "docuvia", "spotify": "tunebox" },
+  "channels": { "star sports": 105, "star sports 1": 105, "star sports 2": 106 },
+  "devices": { "playstation": "console", "ps5": "console", "ps4": "console", "xbox": "console" }
+}

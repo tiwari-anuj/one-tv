@@ -1,0 +1,30 @@
+{
+  "name": "one-tv",
+  "version": "1.0.0",
+  "description": "ONE TV: a premium Fire TV frontend with an Alexa+ voice-control layer (self-hosted MCP server, MCP spec 2025-11-25)",
+  "main": "server/index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "start": "node server/index.js",
+    "build": "node scripts/build.js && cp src/icon.svg dist/icon.svg"
+  },
+  "keywords": [
+    "fire-tv",
+    "alexa-plus",
+    "mcp",
+    "hackathon"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

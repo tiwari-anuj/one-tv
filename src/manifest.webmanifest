@@ -1,0 +1,11 @@
+{
+  "name": "ONE TV",
+  "short_name": "ONE TV",
+  "description": "A Fire TV experience with an Alexa+ voice control layer.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07080d",
+  "theme_color": "#07080d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
